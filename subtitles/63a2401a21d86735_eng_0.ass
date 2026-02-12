@@ -1,0 +1,436 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.50,0:00:01.67,Default,,0,0,0,,Once upon a time, on an island called Sameshima
+Dialogue: 0,0:00:01.67,0:00:02.80,Default,,0,0,0,,Once upon a time, on an island called Sameshima\N[The Mermaid's Tale]
+Dialogue: 0,0:00:02.79,0:00:05.00,Default,,0,0,0,,Once upon a time, on an island called Sameshima
+Dialogue: 0,0:00:05.30,0:00:09.01,Default,,0,0,0,,a beautiful woman and\Nher baby washed ashore.
+Dialogue: 0,0:00:10.09,0:00:13.47,Default,,0,0,0,,The two were very weak,\Nand the island’s village
+Dialogue: 0,0:00:13.51,0:00:16.60,Default,,0,0,0,,chief and his son took great care of them.
+Dialogue: 0,0:00:17.73,0:00:21.07,Default,,0,0,0,,The woman said she came\Nfrom across the sea.
+Dialogue: 0,0:00:21.98,0:00:29.28,Default,,0,0,0,,The woman fell in love with the young\Nshopkeeper and gave birth to a baby.
+Dialogue: 0,0:00:29.99,0:00:34.54,Default,,0,0,0,,But they were driven away and what’s\Nmore, even set upon by night thieves
+Dialogue: 0,0:00:36.25,0:00:36.29,Default,,0,0,0,,Two years had passed when suddenly, a messenger
+Dialogue: 0,0:00:36.29,0:00:38.00,Default,,0,0,0,,Two years had passed when suddenly, a messenger\N[2 years later]
+Dialogue: 0,0:00:38.00,0:00:38.75,Default,,0,0,0,,Two years had passed when suddenly, a messenger
+Dialogue: 0,0:00:38.79,0:00:41.25,Default,,0,0,0,,from the shop came to the island.
+Dialogue: 0,0:00:41.71,0:00:45.84,Default,,0,0,0,,The young master and\Nhis wife were unable to have
+Dialogue: 0,0:00:45.88,0:00:49.26,Default,,0,0,0,,children, so they forcibly\Ntook the child from her.
+Dialogue: 0,0:00:49.76,0:00:54.68,Default,,0,0,0,,Then they slashed the woman with\Na sword and threw her into the sea.
+Dialogue: 0,0:00:55.85,0:01:00.19,Default,,0,0,0,,When the messengers tried\Nto return to the ship,
+Dialogue: 0,0:01:00.23,0:01:04.86,Default,,0,0,0,,the sea became stormy\Nand a terrifying mermaid appeared.
+Dialogue: 0,0:01:05.57,0:01:07.95,Default,,0,0,0,,The servants abandoned\Nthe child in an attempt to run away
+Dialogue: 0,0:01:07.99,0:01:11.08,Default,,0,0,0,,but were eventually engulfed\Nby the waves.
+Dialogue: 0,0:01:11.99,0:01:16.24,Default,,0,0,0,,The mermaid's face was indeed\Nthat of a woman, but the beauty
+Dialogue: 0,0:01:16.29,0:01:20.54,Default,,0,0,0,,she once had was gone she had\Nbecome a hideous vengeful spirit.
+Dialogue: 0,0:01:21.62,0:01:25.04,Default,,0,0,0,,Following the teachings of\NKoetsu Hoshi, who came to
+Dialogue: 0,0:01:25.21,0:01:28.38,Default,,0,0,0,,the island, the village\Nchief's son recited a prayer.
+Dialogue: 0,0:01:30.47,0:01:36.94,Default,,0,0,0,,Then, he mummified the child's body,\Nand the storm subsided.
+Dialogue: 0,0:01:38.02,0:01:43.19,Default,,0,0,0,,And so, the island came to be known\Nas the Island of the Mermaid.
+Dialogue: 0,0:01:45.98,0:01:47.98,Default,,0,0,0,,Don't move! Not even a millimeter!
+Dialogue: 0,0:01:59.49,0:02:02.74,Default,,0,0,0,,This island... handed\Ndown from our ancestors...
+Dialogue: 0,0:02:03.62,0:02:09.21,Default,,0,0,0,,my mother’s... sacred\Nfestival... and that arrow...
+Dialogue: 0,0:02:09.55,0:02:12.30,Default,,0,0,0,,Hey, guest, you're overstepping.
+Dialogue: 0,0:02:12.38,0:02:15.59,Default,,0,0,0,,I’ve been watching you\Nbecause you seem suspicious...
+Dialogue: 0,0:02:15.93,0:02:19.64,Default,,0,0,0,,Hey, did you do what\Nyour mother told you, boy?
+Dialogue: 0,0:02:20.18,0:02:22.18,Default,,0,0,0,,While we are at it, I know everything
+Dialogue: 0,0:02:22.77,0:02:26.27,Default,,0,0,0,,Mama’s boy old man,\Nviolent little girl, and a nasty old hag.
+Dialogue: 0,0:02:26.65,0:02:29.61,Default,,0,0,0,,There's no point in telling you,\Nbut I'll say something sensible.
+Dialogue: 0,0:02:30.65,0:02:32.40,Default,,0,0,0,,Even so, you’re the president, old man.
+Dialogue: 0,0:02:33.74,0:02:35.08,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:02:35.61,0:02:38.40,Default,,0,0,0,,What did you do with that arrow?\NWhat's that lamp?
+Dialogue: 0,0:02:39.20,0:02:40.99,Default,,0,0,0,,Did you do something to the Mori boy?
+Dialogue: 0,0:02:41.16,0:02:44.33,Default,,0,0,0,,Why is the other one unharmed?\NThat's strange!
+Dialogue: 0,0:02:44.75,0:02:49.21,Default,,0,0,0,,For a puppet,\Nyou’re awfully calm and clever.
+Dialogue: 0,0:02:49.75,0:02:51.42,Default,,0,0,0,,You’ve got a sharp tongue, quick\Nthinking and are dangerous too.
+Dialogue: 0,0:02:52.01,0:02:54.89,Default,,0,0,0,,Is that a big filleting knife?
+Dialogue: 0,0:02:55.38,0:02:56.71,Default,,0,0,0,,You’re not exactly leaving openings.
+Dialogue: 0,0:02:57.01,0:02:58.64,Default,,0,0,0,,Trained in some martial art, right?
+Dialogue: 0,0:02:59.22,0:03:03.68,Default,,0,0,0,,You’ve clearly got a fine upbringing.\NYou look neat for your age, too.
+Dialogue: 0,0:03:04.27,0:03:07.27,Default,,0,0,0,,If only you weren’t still nursing\Nfrom mama, you’d be quite the man!
+Dialogue: 0,0:03:07.60,0:03:11.60,Default,,0,0,0,,But really, a showdown\Nbetween a dude and a grandpa?
+Dialogue: 0,0:03:12.15,0:03:13.36,Default,,0,0,0,,That’s just an ugly scene to look at.
+Dialogue: 0,0:03:13.69,0:03:16.69,Default,,0,0,0,,That old hag of a boss\Nand that landmine of a girl.
+Dialogue: 0,0:03:17.41,0:03:21.00,Default,,0,0,0,,Seriously, if this were a manga or anime,\Nthere’s no way they’d gain fans.
+Dialogue: 0,0:03:21.29,0:03:24.46,Default,,0,0,0,,At least give us a hot young boss\Nif you want support.
+Dialogue: 0,0:03:25.16,0:03:27.37,Default,,0,0,0,,Don't insult my family!
+Dialogue: 0,0:03:27.62,0:03:28.54,Default,,0,0,0,,Family, eh?
+Dialogue: 0,0:03:30.67,0:03:30.84,Default,,0,0,0,,[It is said it has the head of a baby, body of a woman and
+Dialogue: 0,0:03:30.84,0:03:31.80,Default,,0,0,0,,[It is said it has the head of a baby, body of a woman and\NI’m pretty sure it was written like this
+Dialogue: 0,0:03:31.80,0:03:32.93,Default,,0,0,0,,tail of fish and lures them\Nthrough the voice of a woman]
+Dialogue: 0,0:03:33.34,0:03:35.09,Default,,0,0,0,,Head is like a baby...
+Dialogue: 0,0:03:37.22,0:03:38.93,Default,,0,0,0,,Body is womanly...
+Dialogue: 0,0:03:41.35,0:03:45.35,Default,,0,0,0,,She lures men with her voice,\Nthen drags them into the sea...
+Dialogue: 0,0:03:46.19,0:03:50.78,Default,,0,0,0,,So this Ugly Mermaid,\Nthat’s your family, isn’t it!
+Dialogue: 0,0:03:51.69,0:03:54.82,Default,,0,0,0,,Whoa—life whirls in\Nfickle three-day bursts
+Dialogue: 0,0:03:54.82,0:03:58.03,Default,,0,0,0,,If you’re in trouble,\Njust call my name
+Dialogue: 0,0:04:10.13,0:04:15.80,Default,,0,0,0,,Every soul conceals\Na midnight in its depths
+Dialogue: 0,0:04:15.80,0:04:19.72,Default,,0,0,0,,Buried farther —\Ndeeper than deep
+Dialogue: 0,0:04:19.76,0:04:21.55,Default,,0,0,0,,Still we wait for\Na shard of light
+Dialogue: 0,0:04:21.60,0:04:24.48,Default,,0,0,0,,I hurl my whole\Nheart into the fight
+Dialogue: 0,0:04:24.47,0:04:27.60,Default,,0,0,0,,Yet the neighbor’s grass\Nkeeps glowing greener
+Dialogue: 0,0:04:27.60,0:04:33.40,Default,,0,0,0,,I stifle a sneeze at the\Ngulf of dream and real
+Dialogue: 0,0:04:34.78,0:04:37.12,Default,,0,0,0,,Time—only time—
+Dialogue: 0,0:04:37.82,0:04:39.61,Default,,0,0,0,,slips quietly away
+Dialogue: 0,0:04:40.86,0:04:45.07,Default,,0,0,0,,How do I escape\Nthis maze of pain?
+Dialogue: 0,0:04:46.12,0:04:47.66,Default,,0,0,0,,My condolences, friend
+Dialogue: 0,0:04:47.70,0:04:50.54,Default,,0,0,0,,I just long to taste happiness
+Dialogue: 0,0:04:50.58,0:04:53.00,Default,,0,0,0,,Even caked in mud,\Nstill seeking love
+Dialogue: 0,0:04:53.00,0:04:56.34,Default,,0,0,0,,Whoa—no room for sorrow here!
+Dialogue: 0,0:04:56.38,0:04:59.30,Default,,0,0,0,,Hate and\Nhurt—Oppekeppe, be gone!
+Dialogue: 0,0:04:59.30,0:05:03.35,Default,,0,0,0,,By the gods, may\Neveryone touch delight
+Dialogue: 0,0:05:03.35,0:05:04.89,Default,,0,0,0,,Reach out your hand
+Dialogue: 0,0:05:04.93,0:05:07.68,Default,,0,0,0,,Let’s sing of a world like that
+Dialogue: 0,0:05:07.85,0:05:12.06,Default,,0,0,0,,I want to become\Nsomebody’s spark of hope
+Dialogue: 0,0:05:17.15,0:05:20.20,Default,,0,0,0,,And meet the you I’ve yet to see
+Dialogue: 0,0:05:22.16,0:05:23.62,Default,,0,0,0,,[EP 11 - The Cat and the mermaid]
+Dialogue: 0,0:05:23.62,0:05:26.25,Default,,0,0,0,,Anyone who insults my family is scum!!
+Dialogue: 0,0:05:26.41,0:05:27.37,Default,,0,0,0,,Apologize!!
+Dialogue: 0,0:05:27.62,0:05:31.00,Default,,0,0,0,,What a temper tantrum!!\NSuch a childish guy!!
+Dialogue: 0,0:05:35.71,0:05:38.09,Default,,0,0,0,,That was close! It’s well-sharpened!
+Dialogue: 0,0:05:38.17,0:05:41.21,Default,,0,0,0,,Anyone who disagrees\Nis the enemy of peace.
+Dialogue: 0,0:05:41.72,0:05:45.56,Default,,0,0,0,,Just like mother said... that\NKirihara brought calamity with him...
+Dialogue: 0,0:05:46.01,0:05:49.01,Default,,0,0,0,,Calamity always comes in the\Nform of a person who is a monster.
+Dialogue: 0,0:05:49.22,0:05:51.76,Default,,0,0,0,,Even in the old tales\NMother told me, it’s the same.
+Dialogue: 0,0:05:52.31,0:05:57.61,Default,,0,0,0,,And this guy’s archery, though\Nderivative, was an extraordinary feat.
+Dialogue: 0,0:05:58.28,0:06:02.99,Default,,0,0,0,,Mom’s words are always right.\NThis is a trial on the road to peace.
+Dialogue: 0,0:06:05.41,0:06:09.58,Default,,0,0,0,,Hey... do you have a mother? A family?
+Dialogue: 0,0:06:09.79,0:06:10.33,Default,,0,0,0,,Huh!
+Dialogue: 0,0:06:10.87,0:06:11.37,Default,,0,0,0,,Nope!
+Dialogue: 0,0:06:12.08,0:06:14.04,Default,,0,0,0,,I thought so.
+Dialogue: 0,0:06:14.25,0:06:18.46,Default,,0,0,0,,You're a bad kid because you don't know\Nthe love of your family or your mother.
+Dialogue: 0,0:06:19.00,0:06:21.34,Default,,0,0,0,,You're jealous of our family.
+Dialogue: 0,0:06:21.51,0:06:22.59,Default,,0,0,0,,Poor thing.
+Dialogue: 0,0:06:24.22,0:06:28.02,Default,,0,0,0,,Children who don't know the warmth of\Ntheir family will become strange people.
+Dialogue: 0,0:06:28.18,0:06:29.97,Default,,0,0,0,,You don't know, do you?
+Dialogue: 0,0:06:30.10,0:06:30.77,Default,,0,0,0,,Poor thing.
+Dialogue: 0,0:06:31.39,0:06:34.98,Default,,0,0,0,,Mother always tells me, ‘You know love.’
+Dialogue: 0,0:06:35.02,0:06:36.98,Default,,0,0,0,,That's an important thing as a person.
+Dialogue: 0,0:06:36.98,0:06:39.36,Default,,0,0,0,,Don't you understand? How pitiful.
+Dialogue: 0,0:06:40.86,0:06:43.32,Default,,0,0,0,,Pitiful, but that means\Nyou’re the villain.
+Dialogue: 0,0:06:43.95,0:06:48.91,Default,,0,0,0,,Even the stories I love, the one who\Ndoesn’t know love is always the villain.
+Dialogue: 0,0:06:50.79,0:06:56.00,Default,,0,0,0,,Villains always have to be defeated.\NEveryone eagerly waits for that moment.
+Dialogue: 0,0:06:56.04,0:07:00.38,Default,,0,0,0,,And when I defeat them, I’m the hero.
+Dialogue: 0,0:07:01.05,0:07:05.22,Default,,0,0,0,,I defeated the bad guys on the island.
+Dialogue: 0,0:07:06.01,0:07:09.60,Default,,0,0,0,,Then my mother praised me\Nand I became even stronger.
+Dialogue: 0,0:07:10.93,0:07:13.68,Default,,0,0,0,,That's what my mother told me.
+Dialogue: 0,0:07:16.40,0:07:18.07,Default,,0,0,0,,You're the weird one.
+Dialogue: 0,0:07:18.44,0:07:20.53,Default,,0,0,0,,Thanks for saying\Nsomething so villainous.
+Dialogue: 0,0:07:20.77,0:07:22.77,Default,,0,0,0,,Now I will defeat you.
+Dialogue: 0,0:07:33.29,0:07:36.08,Default,,0,0,0,,The bowstring was sliced so cleanly...\NWhy couldn’t I cut the rope?
+Dialogue: 0,0:07:36.37,0:07:39.54,Default,,0,0,0,,There are six realms\Nand the path to Nirvana,
+Dialogue: 0,0:07:39.59,0:07:43.14,Default,,0,0,0,,and the harshest of\Nthem the Realm of Hell
+Dialogue: 0,0:07:43.51,0:07:47.01,Default,,0,0,0,,is divided into the Eight Hot\NHells and the Eight Cold Hells,
+Dialogue: 0,0:07:47.34,0:07:48.01,Default,,0,0,0,,and more...
+Dialogue: 0,0:07:49.01,0:07:50.47,Default,,0,0,0,,But never mind that part.
+Dialogue: 0,0:07:52.01,0:07:53.97,Default,,0,0,0,,Among the Eight Hells, there\Nis a place called the Black Hell.
+Dialogue: 0,0:07:54.43,0:07:57.77,Default,,0,0,0,,Among the Eight Great\NHells is the Black Rope Hell
+Dialogue: 0,0:07:57.81,0:07:59.98,Default,,0,0,0,,where sinners are\Nbound by ropes.
+Dialogue: 0,0:08:00.11,0:08:02.95,Default,,0,0,0,,It's stained red with blood,\Nbut it was originally black.
+Dialogue: 0,0:08:03.28,0:08:05.70,Default,,0,0,0,,It's not something of this\Nworld you don’t cut it that easily.
+Dialogue: 0,0:08:06.28,0:08:08.57,Default,,0,0,0,,Yeah... you’re clearly insane.
+Dialogue: 0,0:08:09.11,0:08:10.90,Default,,0,0,0,,By the way, I have one question.
+Dialogue: 0,0:08:11.20,0:08:16.58,Default,,0,0,0,,Didn't your mother tell you\Nnot to point knife at people?
+Dialogue: 0,0:08:17.08,0:08:19.25,Default,,0,0,0,,Forget love that\Nseems a lot more critical.
+Dialogue: 0,0:08:19.83,0:08:21.83,Default,,0,0,0,,Don’t insult my mom, you monster!
+Dialogue: 0,0:08:22.00,0:08:24.00,Default,,0,0,0,,If I wasn’t taught something,\NI couldn’t know it.
+Dialogue: 0,0:08:24.00,0:08:25.96,Default,,0,0,0,,What kind of logic is that?
+Dialogue: 0,0:08:26.84,0:08:28.55,Default,,0,0,0,,Enough already!
+Dialogue: 0,0:08:30.64,0:08:32.56,Default,,0,0,0,,Think for yourself!
+Dialogue: 0,0:08:34.01,0:08:35.72,Default,,0,0,0,,Mom!
+Dialogue: 0,0:08:38.77,0:08:40.19,Default,,0,0,0,,Poor child.
+Dialogue: 0,0:08:40.65,0:08:43.36,Default,,0,0,0,,I'm glad I'm in my 30s now.
+Dialogue: 0,0:08:43.65,0:08:46.57,Default,,0,0,0,,If I were the same age as him...\Nthis would’ve been a mess.
+Dialogue: 0,0:08:48.82,0:08:50.82,Default,,0,0,0,,[Flap flap!]
+Dialogue: 0,0:08:53.91,0:08:54.91,Default,,0,0,0,,Magi! Mori!
+Dialogue: 0,0:08:55.12,0:08:56.96,Default,,0,0,0,,Magi-kun! Mori-kun!
+Dialogue: 0,0:08:56.95,0:08:59.99,Default,,0,0,0,,Even if I shoot a worldly\Narrow... I don’t have the
+Dialogue: 0,0:09:00.04,0:09:03.54,Default,,0,0,0,,power right now to exorcise\Na being from the next world.
+Dialogue: 0,0:09:04.00,0:09:05.00,Default,,0,0,0,,Damn it!
+Dialogue: 0,0:09:11.09,0:09:12.97,Default,,0,0,0,,You did it, boss!\NYou made it in time!
+Dialogue: 0,0:09:19.89,0:09:21.18,Default,,0,0,0,,[Meow]
+Dialogue: 0,0:09:32.16,0:09:33.16,Default,,0,0,0,,[Bieeeeeehhh]
+Dialogue: 0,0:09:35.62,0:09:38.75,Default,,0,0,0,,This was probably the moment\NI realized the most after meeting him.
+Dialogue: 0,0:09:39.41,0:09:43.00,Default,,0,0,0,,There must be a reason\Nto add "San" to Ikebukuro-san.
+Dialogue: 0,0:09:43.42,0:09:46.80,Default,,0,0,0,,I’ll absolutely make sure not\Nto fail the professor’s class!
+Dialogue: 0,0:09:50.17,0:09:51.17,Default,,0,0,0,,Professor, Kyo-chan!
+Dialogue: 0,0:09:51.34,0:09:52.80,Default,,0,0,0,,Thanks for coming!
+Dialogue: 0,0:09:53.51,0:09:56.10,Default,,0,0,0,,Why does that take the form of a mermaid?
+Dialogue: 0,0:09:56.68,0:09:58.89,Default,,0,0,0,,The bit about a mass of\Nspirits becoming a soul is fine,
+Dialogue: 0,0:09:58.93,0:10:01.14,Default,,0,0,0,,fine, but that part was\Nsomewhat puzzling, wasn’t it?
+Dialogue: 0,0:10:01.52,0:10:04.69,Default,,0,0,0,,-Yes.\N-In other words, its true nature is this.
+Dialogue: 0,0:10:04.99,0:10:06.40,Default,,0,0,0,,Ikebukuro, I'll buy you some grilled squid later, so pull on the mermaid's head
+Dialogue: 0,0:10:06.40,0:10:08.40,Default,,0,0,0,,Ikebukuro, I'll buy you some grilled squid later, so pull on the mermaid's head\N[Rotating]
+Dialogue: 0,0:10:08.40,0:10:09.47,Default,,0,0,0,,Ikebukuro, I'll buy you some grilled squid later, so pull on the mermaid's head
+Dialogue: 0,0:10:10.24,0:10:12.12,Default,,0,0,0,,[Motive for behaviour: food]
+Dialogue: 0,0:10:12.15,0:10:17.36,Default,,0,0,0,,Nabeshima, I'm counting on you! You're\Nthe coolest, so pull the mermaid's tail!
+Dialogue: 0,0:10:18.12,0:10:20.12,Default,,0,0,0,,[Motive of action: cool]
+Dialogue: 0,0:10:57.70,0:10:58.99,Default,,0,0,0,,[Aaahh]
+Dialogue: 0,0:10:58.99,0:11:01.99,Default,,0,0,0,,The mermaid's head split in two!
+Dialogue: 0,0:11:02.75,0:11:03.75,Default,,0,0,0,,It's a shark!
+Dialogue: 0,0:11:06.00,0:11:08.67,Default,,0,0,0,,There have been shark accidents\Naround here since ancient times.
+Dialogue: 0,0:11:09.63,0:11:13.30,Default,,0,0,0,,Rarely, great white sharks\Nor tiger sharks appear.
+Dialogue: 0,0:11:13.59,0:11:16.01,Default,,0,0,0,,There are records from the Edo period.
+Dialogue: 0,0:11:16.55,0:11:20.22,Default,,0,0,0,,It seems this place was once\Ncalled Samejima (Shark Island)
+Dialogue: 0,0:11:21.81,0:11:23.98,Default,,0,0,0,,It’s written about the origin\Nof the mermaid legend.
+Dialogue: 0,0:11:24.85,0:11:29.98,Default,,0,0,0,,You were raised on this island,\Nyou might be familiar with this fable.
+Dialogue: 0,0:11:30.57,0:11:32.15,Default,,0,0,0,,Like the monk who suddenly appears.
+Dialogue: 0,0:11:33.28,0:11:35.74,Default,,0,0,0,,And this is Kirihara Yuutaro.
+Dialogue: 0,0:11:36.24,0:11:38.99,Default,,0,0,0,,And this is written by Kirihara\NYutaro-san, Yuei-san’s father.
+Dialogue: 0,0:11:39.74,0:11:41.41,Default,,0,0,0,,Great-grandpa’s... father?
+Dialogue: 0,0:11:41.74,0:11:42.32,Default,,0,0,0,,Yes.
+Dialogue: 0,0:11:42.66,0:11:44.25,Default,,0,0,0,,The contents were quite fascinating.
+Dialogue: 0,0:11:47.00,0:11:48.67,Default,,0,0,0,,The old man from Hanada-san's\Nhouse told the story when he was drunk.
+Dialogue: 0,0:11:48.67,0:11:50.34,Default,,0,0,0,,[The old man from Hanada-san's house told the story when he was drunk]
+Dialogue: 0,0:11:50.75,0:11:50.88,Default,,0,0,0,,A long time ago, when my grandfather was a child, he was told this.
+Dialogue: 0,0:11:50.88,0:11:54.09,Default,,0,0,0,,A long time ago, when my grandfather was a child, he was told this.\N[It is said that Samejima's ancestors came to this island.]
+Dialogue: 0,0:11:54.09,0:11:54.42,Default,,0,0,0,,[It is said that Samejima's ancestors came to this island.]
+Dialogue: 0,0:11:54.42,0:11:57.97,Default,,0,0,0,,It is said that Samejima's\Nancestors came to this island.
+Dialogue: 0,0:11:59.14,0:12:02.14,Default,,0,0,0,,The legend passed down\Non the island is half true.
+Dialogue: 0,0:12:03.02,0:12:04.52,Default,,0,0,0,,This Samejima ancestor, who was the village chief, sold
+Dialogue: 0,0:12:04.56,0:12:08.23,Default,,0,0,0,,the child of a certain\Nwoman as an offering.
+Dialogue: 0,0:12:09.31,0:12:11.77,Default,,0,0,0,,The mother went mad and chased after the ship...\N[The woman went into a state of confusion and chased the shark]
+Dialogue: 0,0:12:11.77,0:12:11.85,Default,,0,0,0,,[The woman went into a state of confusion and chased the shark]
+Dialogue: 0,0:12:12.27,0:12:12.31,Default,,0,0,0,,She was attacked by sharks
+Dialogue: 0,0:12:12.32,0:12:13.70,Default,,0,0,0,,She was attacked by sharks\N[The islanders stabbed the shark with spears
+Dialogue: 0,0:12:13.69,0:12:14.11,Default,,0,0,0,,[The islanders stabbed the shark with spears
+Dialogue: 0,0:12:14.11,0:12:15.49,Default,,0,0,0,,The villagers stabbed at\Nthe sharks with rusted
+Dialogue: 0,0:12:15.49,0:12:16.58,Default,,0,0,0,,but in the end they\Ndied along with the shark]
+Dialogue: 0,0:12:16.57,0:12:18.66,Default,,0,0,0,,spears, but both the\Nwoman and the sharks died.
+Dialogue: 0,0:12:18.99,0:12:19.07,Default,,0,0,0,,Both the woman and the child seem to have disappeared.
+Dialogue: 0,0:12:19.07,0:12:21.03,Default,,0,0,0,,Both the woman and the child seem to have disappeared.\N[It seems the woman and the child died]
+Dialogue: 0,0:12:21.03,0:12:21.41,Default,,0,0,0,,Both the woman and the child seem to have disappeared.
+Dialogue: 0,0:12:21.99,0:12:24.41,Default,,0,0,0,,The woman and the child became corpses\Nand washed into the current mermaid rock.
+Dialogue: 0,0:12:24.41,0:12:26.91,Default,,0,0,0,,[The woman and the child became corpses\Nand washed into the current mermaid rock.]
+Dialogue: 0,0:12:27.66,0:12:29.95,Default,,0,0,0,,After returning from the war,\NYuhachi (the woman's son)
+Dialogue: 0,0:12:29.96,0:12:32.59,Default,,0,0,0,,kept mumbling\Nabout seeing mermaids
+Dialogue: 0,0:12:35.26,0:12:40.14,Default,,0,0,0,,A soul born from the island’s dark\Nhistory, a fused spirit of human and fish,
+Dialogue: 0,0:12:40.18,0:12:46.27,Default,,0,0,0,,matured over years of unresolved grief\Nand became a massive emotional monster.
+Dialogue: 0,0:12:46.77,0:12:51.36,Default,,0,0,0,,Even in folklore, there are cases\Nwhere strong emotions at death cause
+Dialogue: 0,0:12:52.02,0:12:55.86,Default,,0,0,0,,spirits to attach themselves to\Nnearby animals and become monsters.
+Dialogue: 0,0:12:56.28,0:12:58.28,Default,,0,0,0,,For example, a ghost cat.
+Dialogue: 0,0:12:58.90,0:13:01.90,Default,,0,0,0,,That's like Plum Blossom\NWater Split by Santo Kyoden.
+Dialogue: 0,0:13:02.16,0:13:03.58,Default,,0,0,0,,It was a goldfish.
+Dialogue: 0,0:13:03.91,0:13:08.54,Default,,0,0,0,,Something about beans\Nin front of the great figure...
+Dialogue: 0,0:13:09.33,0:13:12.71,Default,,0,0,0,,Professor. I think it all\Ncomes from that old tale...
+Dialogue: 0,0:13:13.21,0:13:14.96,Default,,0,0,0,,I’ll pay for the exorcism.\NI’m just a part-timer now,
+Dialogue: 0,0:13:15.00,0:13:16.75,Default,,0,0,0,,but I’ll pay it back once\NI become a working adult.
+Dialogue: 0,0:13:18.01,0:13:18.68,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:13:19.34,0:13:20.17,Default,,0,0,0,,I've already received it.
+Dialogue: 0,0:13:21.55,0:13:24.76,Default,,0,0,0,,Earlier, from the Kirihara house\Nstorage, along with those items,
+Dialogue: 0,0:13:25.31,0:13:27.60,Default,,0,0,0,,the first edition of ‘The Restaurant\Nof Many Orders’ came up.
+Dialogue: 0,0:13:28.23,0:13:29.44,Default,,0,0,0,,You can look for it.
+Dialogue: 0,0:13:30.02,0:13:31.56,Default,,0,0,0,,It's quite valuable.
+Dialogue: 0,0:13:32.19,0:13:34.69,Default,,0,0,0,,Your great-grandfather\Ngave it to me because
+Dialogue: 0,0:13:34.69,0:13:37.19,Default,,0,0,0,,his great-grandchild\Nis being taken care of.
+Dialogue: 0,0:13:41.49,0:13:43.49,Default,,0,0,0,,As for Mogura, your reward\Nis... a moth-eaten backpack.
+Dialogue: 0,0:13:44.28,0:13:45.28,Default,,0,0,0,,I don't want it!
+Dialogue: 0,0:13:47.24,0:13:48.32,Default,,0,0,0,,Tokyo Professor!
+Dialogue: 0,0:13:48.58,0:13:49.29,Default,,0,0,0,,Listen to this!
+Dialogue: 0,0:13:49.33,0:13:51.00,Default,,0,0,0,,This guy hit me on the head!
+Dialogue: 0,0:13:51.04,0:13:53.50,Default,,0,0,0,,With an iron lamp or something.
+Dialogue: 0,0:13:53.63,0:13:55.09,Default,,0,0,0,,Look at this scar!
+Dialogue: 0,0:13:55.34,0:13:55.47,Default,,0,0,0,,Where is the scar?
+Dialogue: 0,0:13:55.46,0:13:56.80,Default,,0,0,0,,Where is the scar?\N[Scratching]
+Dialogue: 0,0:13:56.80,0:13:56.97,Default,,0,0,0,,[Scratching]
+Dialogue: 0,0:13:57.00,0:13:58.79,Default,,0,0,0,,What? It's gone?
+Dialogue: 0,0:13:58.84,0:13:59.84,Default,,0,0,0,,It's healed?
+Dialogue: 0,0:14:00.22,0:14:02.72,Default,,0,0,0,,You tripped and fell on your own.
+Dialogue: 0,0:14:03.01,0:14:04.60,Default,,0,0,0,,Maybe you were hallucinating?
+Dialogue: 0,0:14:05.14,0:14:08.52,Default,,0,0,0,,No way! There's a puddle here!
+Dialogue: 0,0:14:08.77,0:14:11.15,Default,,0,0,0,,Maybe it’s blood from\Ngutting fish or something?
+Dialogue: 0,0:14:11.44,0:14:12.07,Default,,0,0,0,,Ridiculous!
+Dialogue: 0,0:14:12.48,0:14:17.82,Default,,0,0,0,,By the way, can you see something?\NThis isn't a hallucination.
+Dialogue: 0,0:14:28.95,0:14:34.00,Default,,0,0,0,,I can't say I've become close to you,\Nbut I do feel a deep connection with you.
+Dialogue: 0,0:14:34.54,0:14:37.42,Default,,0,0,0,,This is the payback for\Neverything so far. Face it.
+Dialogue: 0,0:14:38.05,0:14:42.64,Default,,0,0,0,,Mama! Mama! Mama!
+Dialogue: 0,0:14:43.68,0:14:47.89,Default,,0,0,0,,Earlier I said that Maki and Yaeko\Nadjusted quickly to what they saw.
+Dialogue: 0,0:14:48.39,0:14:50.27,Default,,0,0,0,,But the more stubborn the mind,\Nthe more extreme the breakdown.
+Dialogue: 0,0:14:51.60,0:14:54.02,Default,,0,0,0,,Now the question is, when\Nwill he return to sanity?
+Dialogue: 0,0:14:54.44,0:14:56.52,Default,,0,0,0,,So this... is what they call\Na SAN Check failure... huh!
+Dialogue: 0,0:14:56.79,0:14:58.15,Default,,0,0,0,,Mom! Mom! Mom! Mom!
+Dialogue: 0,0:14:58.15,0:15:00.15,Default,,0,0,0,,Mom! Mom! Mom! Mom!\N[Twitch]
+Dialogue: 0,0:15:00.15,0:15:00.53,Default,,0,0,0,,Mom! Mom! Mom! Mom!
+Dialogue: 0,0:15:00.53,0:15:02.53,Default,,0,0,0,,Mom! Mom! Mom! Mom!\N[Clench]
+Dialogue: 0,0:15:02.53,0:15:03.99,Default,,0,0,0,,Mom! Mom! Mom! Mom!
+Dialogue: 0,0:15:05.57,0:15:06.99,Default,,0,0,0,,I'm sorry, Shio-chan.
+Dialogue: 0,0:15:06.99,0:15:08.20,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:15:09.62,0:15:12.62,Default,,0,0,0,,Papa and the others will take the\Nbike to get to Mogura-chan quickly!
+Dialogue: 0,0:15:12.91,0:15:16.37,Default,,0,0,0,,Let's go down to the sea\Nand see if we can help.
+Dialogue: 0,0:15:17.17,0:15:17.42,Default,,0,0,0,,We’ll head down to the sea to see if we can help with anything!
+Dialogue: 0,0:15:17.42,0:15:19.92,Default,,0,0,0,,We’ll head down to the sea to see if we can help with anything!\N[Huff huff]
+Dialogue: 0,0:15:19.92,0:15:19.96,Default,,0,0,0,,[Huff huff]
+Dialogue: 0,0:15:19.96,0:15:22.05,Default,,0,0,0,,But this slope is killing my knees...
+Dialogue: 0,0:15:22.92,0:15:24.00,Default,,0,0,0,,You're shaking.
+Dialogue: 0,0:15:25.72,0:15:29.60,Default,,0,0,0,,But once you pass 30... it\Nhits you... from the inside!!
+Dialogue: 0,0:15:30.56,0:15:33.56,Default,,0,0,0,,But you look like you will\Nbe fine even after you turn 50.
+Dialogue: 0,0:15:34.06,0:15:35.06,Default,,0,0,0,,Absolutely!
+Dialogue: 0,0:15:35.14,0:15:38.19,Default,,0,0,0,,My 80-year-old grandmother\Nalso participates in triathlons.
+Dialogue: 0,0:15:38.48,0:15:39.61,Default,,0,0,0,,I'll carry you down if needed.
+Dialogue: 0,0:15:39.98,0:15:42.86,Default,,0,0,0,,Then maybe I will take\Nyou up on that offer...
+Dialogue: 0,0:15:46.28,0:15:48.70,Default,,0,0,0,,Wow! My knees feel at peace.
+Dialogue: 0,0:15:55.62,0:15:57.21,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:15:57.58,0:16:00.79,Default,,0,0,0,,Since an islander fell in the sea,\Nwe should go check.
+Dialogue: 0,0:16:00.96,0:16:02.42,Default,,0,0,0,,You too, Yui-chan?
+Dialogue: 0,0:16:02.59,0:16:03.42,Default,,0,0,0,,Yes.
+Dialogue: 0,0:16:03.42,0:16:07.01,Default,,0,0,0,,Yes. An islander fell,\Nso I have to check on them.
+Dialogue: 0,0:16:07.38,0:16:10.01,Default,,0,0,0,,But from what I’ve heard, they’re safe.
+Dialogue: 0,0:16:10.01,0:16:14.01,Default,,0,0,0,,Great! A miracle! Oh, please get in.
+Dialogue: 0,0:16:18.27,0:16:19.27,Default,,0,0,0,,Hey, Yui-chan.
+Dialogue: 0,0:16:19.27,0:16:20.86,Default,,0,0,0,,Have you ever left the island?
+Dialogue: 0,0:16:21.27,0:16:21.60,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:16:22.02,0:16:23.98,Default,,0,0,0,,I think it would be nice\Nto go out at least once.
+Dialogue: 0,0:16:24.28,0:16:29.29,Default,,0,0,0,,That sounds nice, fun!\NBut I have to work for the island!
+Dialogue: 0,0:16:29.53,0:16:32.45,Default,,0,0,0,,I think there are lots of jobs\Nsuited for you, Yui-chan.
+Dialogue: 0,0:16:32.91,0:16:35.45,Default,,0,0,0,,You should try various experiences.
+Dialogue: 0,0:16:36.04,0:16:39.25,Default,,0,0,0,,Being a dominatrix, for example.
+Dialogue: 0,0:16:39.54,0:16:42.38,Default,,0,0,0,,-What? -Huh?\N-Oh, nothing.
+Dialogue: 0,0:16:45.46,0:16:46.59,Default,,0,0,0,,Um...
+Dialogue: 0,0:16:46.92,0:16:48.38,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:16:48.80,0:16:50.01,Default,,0,0,0,,-I think it's okay!\N-I think it's okay!
+Dialogue: 0,0:16:50.14,0:16:52.14,Default,,0,0,0,,Don't be so desperate!
+Dialogue: 0,0:16:52.39,0:16:53.48,Default,,0,0,0,,-We’ll come as customers!\N-We’ll come as customers!
+Dialogue: 0,0:16:54.01,0:16:56.01,Default,,0,0,0,,-How about the fillet-three-ways course?\N-How about the fillet-three-ways course?
+Dialogue: 0,0:16:56.23,0:16:58.61,Default,,0,0,0,,Stop pitching ideas based\Non the island’s branding!
+Dialogue: 0,0:16:58.73,0:17:00.94,Default,,0,0,0,,And don’t yell in stereo\Nfrom inside the car!
+Dialogue: 0,0:17:01.02,0:17:02.81,Default,,0,0,0,,I think there’s a real demand for it.
+Dialogue: 0,0:17:03.23,0:17:05.86,Default,,0,0,0,,You have the qualities\Nfor that kind of genre.
+Dialogue: 0,0:17:06.15,0:17:07.78,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:17:08.11,0:17:10.70,Default,,0,0,0,,Genre? Tokyo’s a fancy town.
+Dialogue: 0,0:17:10.86,0:17:15.11,Default,,0,0,0,,Professor's wife you’re\Na bit of a strange one, huh.
+Dialogue: 0,0:17:16.54,0:17:17.42,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:17:18.00,0:17:23.01,Default,,0,0,0,,But isn’t what you did to\NMori-kun even stranger?
+Dialogue: 0,0:17:24.29,0:17:25.58,Default,,0,0,0,,Eh, what’s this all of a sudden?
+Dialogue: 0,0:17:26.00,0:17:27.71,Default,,0,0,0,,Bad deeds always come to light.
+Dialogue: 0,0:17:28.51,0:17:31.18,Default,,0,0,0,,Don't insult people\Nwith your weird assumptions.
+Dialogue: 0,0:17:31.68,0:17:33.01,Default,,0,0,0,,You're smart.
+Dialogue: 0,0:17:33.35,0:17:36.31,Default,,0,0,0,,Even when caught off guard,\Nyou don’t panic and dig your own grave.
+Dialogue: 0,0:17:36.93,0:17:38.77,Default,,0,0,0,,I'm sure you're good at that.
+Dialogue: 0,0:17:39.35,0:17:44.11,Default,,0,0,0,,That’s why I recommend leaving\Nthe island once, since you’re young.
+Dialogue: 0,0:17:44.40,0:17:46.57,Default,,0,0,0,,That's enough, Auntie!
+Dialogue: 0,0:17:47.03,0:17:49.62,Default,,0,0,0,,Sometimes it’s important\Nto listen to auntie.
+Dialogue: 0,0:17:50.28,0:17:52.41,Default,,0,0,0,,This is creepy.\NWhat even are you talking about?
+Dialogue: 0,0:17:52.95,0:17:57.12,Default,,0,0,0,,I don’t know what you’ve\Nheard or imagined, but stop it.
+Dialogue: 0,0:17:57.83,0:17:59.71,Default,,0,0,0,,I don’t need your pointless concerns.
+Dialogue: 0,0:18:00.21,0:18:02.21,Default,,0,0,0,,What do the islanders\Nmean to you, Yui-Chan?
+Dialogue: 0,0:18:02.67,0:18:04.01,Default,,0,0,0,,What does Mori-kun mean?
+Dialogue: 0,0:18:04.42,0:18:06.51,Default,,0,0,0,,Are those two important friends to you?
+Dialogue: 0,0:18:08.21,0:18:09.59,Default,,0,0,0,,Please stop.
+Dialogue: 0,0:18:09.97,0:18:10.80,Default,,0,0,0,,They're servants.
+Dialogue: 0,0:18:11.34,0:18:14.01,Default,,0,0,0,,I have helpers at home too,\Nand they’re all important to me.
+Dialogue: 0,0:18:14.53,0:18:15.43,Default,,0,0,0,,What is it? A servant is a servant! They exist to be controlled!
+Dialogue: 0,0:18:15.43,0:18:18.68,Default,,0,0,0,,What is it? A servant is a servant! They exist to be controlled!\N[Ugh]
+Dialogue: 0,0:18:18.68,0:18:18.70,Default,,0,0,0,,What is it? A servant is a servant! They exist to be controlled!
+Dialogue: 0,0:18:18.85,0:18:18.93,Default,,0,0,0,,There it is, the truth from deep inside!
+Dialogue: 0,0:18:18.93,0:18:20.85,Default,,0,0,0,,There it is, the truth from deep inside!\N[Blehh]
+Dialogue: 0,0:18:20.85,0:18:20.89,Default,,0,0,0,,[Blehh]
+Dialogue: 0,0:18:21.39,0:18:25.06,Default,,0,0,0,,From what I’ve heard,\Nyour family thoroughly
+Dialogue: 0,0:18:25.11,0:18:29.57,Default,,0,0,0,,excludes anyone not blood-related!
+Dialogue: 0,0:18:29.82,0:18:34.41,Default,,0,0,0,,You even reject spouses there’s\Nzero trust outside your bloodline!
+Dialogue: 0,0:18:34.78,0:18:36.57,Default,,0,0,0,,Why do you know about my family structure?
+Dialogue: 0,0:18:37.16,0:18:41.00,Default,,0,0,0,,Furthermore, you lack a properly\Nindependent male role model!
+Dialogue: 0,0:18:41.96,0:18:42.00,Default,,0,0,0,,A role model?
+Dialogue: 0,0:18:42.00,0:18:43.08,Default,,0,0,0,,A role model?\N[Role model]
+Dialogue: 0,0:18:43.08,0:18:43.33,Default,,0,0,0,,[Role model]
+Dialogue: 0,0:18:43.50,0:18:47.63,Default,,0,0,0,,And you even have a compulsive\Nobsession with controlling others!
+Dialogue: 0,0:18:49.09,0:18:53.85,Default,,0,0,0,,That's why you got so angry when\NMori-kun didn't submit to your will.
+Dialogue: 0,0:18:54.38,0:18:56.97,Default,,0,0,0,,Shut up! Shut up!\NWho do you think you are?
+Dialogue: 0,0:18:57.22,0:19:00.22,Default,,0,0,0,,I'm an adult who has a duty\Nto guide the younger generation.
+Dialogue: 0,0:19:00.60,0:19:03.06,Default,,0,0,0,,Shut up! I'm twenty years old!
+Dialogue: 0,0:19:03.27,0:19:07.40,Default,,0,0,0,,You can go play house with your\Nhusband and keep your head in the clouds.
+Dialogue: 0,0:19:07.44,0:19:09.15,Default,,0,0,0,,I'm going to rule the island myself!
+Dialogue: 0,0:19:09.19,0:19:12.15,Default,,0,0,0,,Even a spouse is just an outsider!
+Dialogue: 0,0:19:12.24,0:19:14.74,Default,,0,0,0,,Fake love and loyalty they’re worthless!
+Dialogue: 0,0:19:17.66,0:19:17.79,Default,,0,0,0,,Believe. Release. Secret technique.
+Dialogue: 0,0:19:17.78,0:19:19.24,Default,,0,0,0,,Believe. Release. Secret technique.\N[Forbidden]
+Dialogue: 0,0:19:19.24,0:19:19.28,Default,,0,0,0,,Believe. Release. Secret technique.
+Dialogue: 0,0:19:19.28,0:19:19.91,Default,,0,0,0,,Believe. Release. Secret technique.\N[Unleashed]
+Dialogue: 0,0:19:19.91,0:19:19.95,Default,,0,0,0,,Believe. Release. Secret technique.
+Dialogue: 0,0:19:19.95,0:19:20.66,Default,,0,0,0,,Believe. Release. Secret technique.\N[Secret technique]
+Dialogue: 0,0:19:20.66,0:19:21.37,Default,,0,0,0,,[Secret technique]
+Dialogue: 0,0:19:21.83,0:19:27.38,Default,,0,0,0,,When I was 18, this ring was\Ngiven to me, he told me this--
+Dialogue: 0,0:19:31.46,0:19:32.96,Default,,0,0,0,,Magi-kun, Mori-kun!
+Dialogue: 0,0:19:33.67,0:19:34.67,Default,,0,0,0,,I'm so happy!
+Dialogue: 0,0:19:36.13,0:19:37.05,Default,,0,0,0,,Hey!
+Dialogue: 0,0:19:37.55,0:19:39.34,Default,,0,0,0,,Kyoko, you're here too.
+Dialogue: 0,0:19:40.39,0:19:41.52,Default,,0,0,0,,Kyoko, what's wrong?
+Dialogue: 0,0:19:42.43,0:19:44.56,Default,,0,0,0,,[Guilty person]
+Dialogue: 0,0:19:44.94,0:19:47.57,Default,,0,0,0,,I won’t believe such a story!
+Dialogue: 0,0:19:47.56,0:19:49.56,Default,,0,0,0,,It's a lie that someone would\Nsay something like that to me!
+Dialogue: 0,0:19:49.61,0:19:51.32,Default,,0,0,0,,There's no such person!
+Dialogue: 0,0:19:51.36,0:19:54.61,Default,,0,0,0,,I'm going to live\Nmy life to the fullest!
+Dialogue: 0,0:19:54.61,0:19:55.99,Default,,0,0,0,,We'll say it!
+Dialogue: 0,0:19:56.41,0:20:00.58,Default,,0,0,0,,You’re just blindly obedient!\NI don’t need that.
+Dialogue: 0,0:20:00.58,0:20:03.58,Default,,0,0,0,,No! But if you tell us what\Nto say, we’ll say anything!!
+Dialogue: 0,0:20:04.08,0:20:06.00,Default,,0,0,0,,It seems like something\Nhappened, but I won't ask.
+Dialogue: 0,0:20:07.08,0:20:08.71,Default,,0,0,0,,Did Ikebukuro-chan do well?
+Dialogue: 0,0:20:09.29,0:20:12.42,Default,,0,0,0,,Ikebukuro is now eating\Na mermaid's kidney.
+Dialogue: 0,0:20:22.39,0:20:24.35,Default,,0,0,0,,That's a mermaid's thorny psychopath!
+Dialogue: 0,0:20:24.43,0:20:26.97,Default,,0,0,0,,It’s the mermaid’s last-ditch tantrum.
+Dialogue: 0,0:20:28.52,0:20:31.52,Default,,0,0,0,,Something’s... holding me down!
+Dialogue: 0,0:20:31.77,0:20:33.11,Default,,0,0,0,,-Miss Samejima?\N-She’s getting pulled further out!
+Dialogue: 0,0:20:33.23,0:20:34.90,Default,,0,0,0,,It's going far!
+Dialogue: 0,0:20:35.24,0:20:36.53,Default,,0,0,0,,Leave it to me!
+Dialogue: 0,0:20:39.57,0:20:40.24,Default,,0,0,0,,Shio-chan!
+Dialogue: 0,0:20:43.87,0:20:45.33,Default,,0,0,0,,What!!!!
+Dialogue: 0,0:20:45.75,0:20:46.04,Default,,0,0,0,,Shio-chan, you just wanted to go for a swim!
+Dialogue: 0,0:20:46.04,0:20:48.17,Default,,0,0,0,,Shio-chan, you just wanted to go for a swim!\N[Pen]
+Dialogue: 0,0:20:48.17,0:20:48.21,Default,,0,0,0,,[Pen]
+Dialogue: 0,0:20:48.21,0:20:52.01,Default,,0,0,0,,I thought this island had a\Nbeach... so I wore this as underwear!
+Dialogue: 0,0:20:52.50,0:20:55.75,Default,,0,0,0,,If it was a beach, that\Nswimsuit’s still a strange choice.
+Dialogue: 0,0:20:56.01,0:20:58.22,Default,,0,0,0,,Maybe she intended\Na long-distance swim?
+Dialogue: 0,0:20:58.22,0:21:01.89,Default,,0,0,0,,But what was she planning\Nto wear after that...
+Dialogue: 0,0:21:03.01,0:21:04.01,Default,,0,0,0,,It's dangerous!
+Dialogue: 0,0:21:04.10,0:21:06.27,Default,,0,0,0,,I told you the currents are unique!
+Dialogue: 0,0:21:07.43,0:21:08.43,Default,,0,0,0,,It's me!
+Dialogue: 0,0:21:09.35,0:21:10.23,Default,,0,0,0,,Oh!
+Dialogue: 0,0:21:16.57,0:21:19.70,Default,,0,0,0,,This is the same sea that Magi\Nand I desperately tried to reach.
+Dialogue: 0,0:21:24.45,0:21:27.54,Default,,0,0,0,,Thus, a new mermaid legend was born here.
+Dialogue: 0,0:21:28.37,0:21:31.87,Default,,0,0,0,,At that time, a young woman\Nappeared, swimming like a
+Dialogue: 0,0:21:31.88,0:21:35.34,Default,,0,0,0,,storm, and saved the village\Nchief’s daughter, they say.
+Dialogue: 0,0:21:36.05,0:21:39.68,Default,,0,0,0,,Her speed was beyond human\Ncapability, and that must truly have
+Dialogue: 0,0:21:39.72,0:21:43.31,Default,,0,0,0,,been the mermaid passed down\Nthrough generations on this island...
+Dialogue: 0,0:21:43.93,0:21:47.10,Default,,0,0,0,,Later, Grandma Hanada would say.
+Dialogue: 0,0:21:48.56,0:21:50.44,Default,,0,0,0,,I forgot to bring spare underwear...
+Dialogue: 0,0:21:51.27,0:21:53.81,Default,,0,0,0,,President Samejima hasn’t arrived yet?
+Dialogue: 0,0:21:59.11,0:22:00.40,Default,,0,0,0,,Mermaids...
+Dialogue: 0,0:22:00.74,0:22:03.12,Default,,0,0,0,,Mermaids are scary!
+Dialogue: 0,0:22:12.62,0:22:15.96,Default,,0,0,0,,Hey. Tasteless.
+Dialogue: 0,0:22:15.96,0:22:19.80,Default,,0,0,0,,A faith vessel swarmed with conductors,
+Dialogue: 0,0:22:19.80,0:22:22.34,Default,,0,0,0,,ha—won't even bend.
+Dialogue: 0,0:22:23.26,0:22:27.56,Default,,0,0,0,,This town's nature\Njust empty boasts clashing.
+Dialogue: 0,0:22:27.60,0:22:28.68,Default,,0,0,0,,Ah, what should I do?
+Dialogue: 0,0:22:28.68,0:22:29.89,Default,,0,0,0,,Now that I see your true form—
+Dialogue: 0,0:22:29.89,0:22:32.23,Default,,0,0,0,,what's opened can't be shut,
+Dialogue: 0,0:22:32.27,0:22:34.15,Default,,0,0,0,,those days won't return.
+Dialogue: 0,0:22:34.15,0:22:35.86,Default,,0,0,0,,Between existence and illusion,
+Dialogue: 0,0:22:35.90,0:22:37.74,Default,,0,0,0,,still trapped in a sleeping home,
+Dialogue: 0,0:22:37.73,0:22:39.48,Default,,0,0,0,,prayers and souls never freed.
+Dialogue: 0,0:22:39.53,0:22:41.66,Default,,0,0,0,,A story too heavy for words.
+Dialogue: 0,0:22:48.62,0:22:52.04,Default,,0,0,0,,Let's fly and wait.\NFly, all jumbled up.
+Dialogue: 0,0:22:52.08,0:22:55.04,Default,,0,0,0,,Drenched in drunkenness,
+Dialogue: 0,0:22:55.04,0:22:57.54,Default,,0,0,0,,stumble beyond—
+Dialogue: 0,0:22:57.54,0:22:59.42,Default,,0,0,0,,Even the world's knights
+Dialogue: 0,0:22:59.42,0:23:03.38,Default,,0,0,0,,can't look away now,
+Dialogue: 0,0:23:03.43,0:23:04.60,Default,,0,0,0,,just grit your teeth.
+Dialogue: 0,0:23:04.84,0:23:06.68,Default,,0,0,0,,Everything, down to the heart,
+Dialogue: 0,0:23:06.68,0:23:09.52,Default,,0,0,0,,shattered beyond repair.
+Dialogue: 0,0:23:09.64,0:23:11.85,Default,,0,0,0,,Let's all fade away.
+Dialogue: 0,0:23:12.14,0:23:13.93,Default,,0,0,0,,Even a pathless illusion—
+Dialogue: 0,0:23:13.94,0:23:17.57,Default,,0,0,0,,I won't let go of your hand.
+Dialogue: 0,0:23:18.15,0:23:20.69,Default,,0,0,0,,Ah, how dull.
+Dialogue: 0,0:23:21.44,0:23:25.24,Default,,0,0,0,,A vessel stuffed with hollow landlords,
+Dialogue: 0,0:23:25.24,0:23:28.87,Default,,0,0,0,,ha—futile.
+Dialogue: 0,0:23:28.95,0:23:33.25,Default,,0,0,0,,This town's slope—where prayers collide.
+Dialogue: 0,0:23:35.42,0:23:39.68,Default,,0,0,0,,[Ep 12 - In midst of the rains]
